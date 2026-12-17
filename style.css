@@ -1,0 +1,111 @@
+/* =========================================
+   1. Variables & styles généraux (thème noir)
+   ========================================= */
+:root {
+  --bg-main: #0d0f12;
+  --bg-card: #16191f;
+  --bg-elevated: #1e222a;
+  --text-main: #f3f4f6;
+  --text-muted: #a1a7b3;
+  --accent: #e11d48;
+  --border-subtle: #2a2f3a;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  min-height: 100vh;
+}
+
+/* =========================================
+   2. Navigation & en-tête
+   ========================================= */
+.portfolio-navbar {
+  background-color: var(--bg-card);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.portfolio-navbar .navbar-item,
+.portfolio-navbar .navbar-link {
+  color: var(--text-main);
+}
+
+.portfolio-navbar .navbar-item:hover {
+  background-color: var(--bg-elevated);
+  color: var(--text-main);
+}
+
+.portfolio-hero {
+  background: linear-gradient(135deg, #111318 0%, #1b1f27 100%);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.portfolio-hero__avatar {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid var(--accent);
+}
+
+/* =========================================
+   3. Cartes, sections & badges
+   ========================================= */
+.section-block {
+  padding: 2.5rem 1.25rem;
+}
+
+.section-block__title {
+  color: var(--text-main);
+  border-left: 4px solid var(--accent);
+  padding-left: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.dark-card {
+  background-color: var(--bg-card);
+  color: var(--text-main);
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.dark-card .card-header-title {
+  color: var(--text-main);
+}
+
+.dark-card .content {
+  color: var(--text-main);
+}
+
+.text-muted-custom {
+  color: var(--text-muted);
+}
+
+.skill-badge {
+  background-color: var(--bg-elevated);
+  color: var(--text-main);
+  border: 1px solid var(--border-subtle);
+  margin: 0.2rem;
+}
+
+.recipe-card__image img {
+  height: 210px;
+  object-fit: cover;
+}
+
+.recipe-card__steps {
+  margin-top: auto;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.portfolio-footer {
+  background-color: var(--bg-card);
+  border-top: 1px solid var(--border-subtle);
+  color: var(--text-muted);
+  padding: 2rem 1rem;
+  margin-top: 3rem;
+}
